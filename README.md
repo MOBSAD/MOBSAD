@@ -35,16 +35,7 @@ Trabalho principalmente com **Python, Go e Shell**, criando scripts e integraç�
 
 ## 📊 Estatísticas do GitHub
 
-![MOBSAD's GitHub stats](https://github-readme-stats.vercel.app/api?username=MOBSAD&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MOBSAD&layout=compact&theme=radical)
-
 ![GitHub Streak](https://streak-stats.demolab.com/?user=MOBSAD&theme=radical)
-
----
-
-## 🏆 Troféus
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=MOBSAD&theme=radical&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
